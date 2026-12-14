@@ -1,0 +1,16 @@
+{
+  "name": "mt-config",
+  "version": "0.1.0",
+  "description": "Configuration manager",
+  "license": "MIT",
+  "author": "Mike Terry",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "NODE_ENV=dev nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
