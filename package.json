@@ -1,6 +1,6 @@
 {
-  "name": "mt-config",
-  "version": "0.1.0",
+  "name": "zyx-config",
+  "version": "0.50.0",
   "description": "Configuration manager",
   "license": "MIT",
   "author": "Mike Terry",
